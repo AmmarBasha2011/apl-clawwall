@@ -1,20 +1,20 @@
 {
-  "name": "clawwall",
-  "package": "clawwall",
-  "version": "1.0.0",
-  "title": "مكتبة clawwall — مكتبة clawguard للغة APL للغة APL",
-  "description": "مكتبة clawguard للغة APL. كلمات عربية للغة APL تلف حزمة clawguard.",
-  "entry": "clawwall_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clawwall"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clawwall"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clawwall"
+ "name": "clawwall",
+ "package": "clawwall",
+ "version": "1.0.0",
+ "title": "مكتبة clawwall للغة APL",
+ "description": "مكتبة clawguard للغة APL. كلمات عربية للغة APL تلف حزمة clawguard.",
+ "entry": "clawwall_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clawwall"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clawwall"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clawwall"
 }
